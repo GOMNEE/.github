@@ -1,23 +1,21 @@
-[![Gomnee · Research, write and review](https://raw.githubusercontent.com/GOMNEE/.github/main/profile/gomnee.svg)](https://gomnee.com/)
+[![Gomnee, the marketing plugin for Claude](https://raw.githubusercontent.com/GOMNEE/.github/main/profile/gomnee.svg)](https://gomnee.com/)
 
-## What should your site answer next?
+**Gomnee is the marketing plugin for Claude that helps founders get seen.** It researches your market and publishes what you approve.
 
-[Gomnee](https://gomnee.com/) uses your site and Google Search Console data to find questions your readers ask. AI agents research those questions and draft articles with sources. You decide which steps run automatically and which need your review.
+You talk to Claude. Gomnee brings it current data about your market, Claude does the writing, and the finished piece goes to your website, Instagram or X. You get the last word.
 
-[**Audit a site for free**](https://app.gomnee.com/audit) · [Watch the 76-second walkthrough](https://www.youtube.com/watch?v=A8oWi2gvKKY) · [See how approvals work](https://gomnee.com/governance)
+[**Add Gomnee to Claude**](https://claude.ai/directory/connectors/gomnee) · [What is Gomnee? The full story](https://gomnee.com/blog/what-is-gomnee) · [Support](mailto:support@gomnee.com)
 
-### Work with your AI assistant
+Your first post is free. After that, plans start at US$19 a month for each company. The free Claude plan is enough.
 
-[**Gomnee plugins**](https://github.com/GOMNEE/gomnee-plugins) bring nine skills to Claude and Codex. Connect your workspace and try asking “Which questions should we cover next, and what already ranks for them?”
+### Connect your own website
 
-[Install the plugin](https://github.com/GOMNEE/gomnee-plugins#install) · [Explore the skills](https://github.com/GOMNEE/gomnee-plugins/blob/main/plugins/gomnee/README.md#skills)
+Today Gomnee publishes to WordPress, Framer, Ghost or your own CMS. More to come. For your own CMS, give your coding agent [this guide](https://gomnee.com/.well-known/agent-skills/make-site-gomnee-ready/SKILL.md).
 
-### Build a site you own
+### Looking for the old Gomnee?
 
-[**Personal site starter**](https://github.com/GOMNEE/starter-personal-site) gives you a Next.js blog in your own repository. Preview each article on your actual layout before publishing. Approved articles live in your Postgres database.
-
-[Use the template](https://github.com/GOMNEE/starter-personal-site/generate) · [Follow the build guide](https://gomnee.com/build)
+Until December 2026, Gomnee was a dashboard with nine skills for Claude and Codex. Today's version replaced it. If you installed the old plugin, [here's how to remove it](https://github.com/GOMNEE/gomnee-plugins#if-you-installed-the-old-plugin).
 
 ---
 
-[Live sites](https://gomnee.com/showcase) · [Assistant guide](https://gomnee.com/docs/assistants) · [Support](https://gomnee.com/support)
+[Federico Jan](https://x.com/federicojan_) makes Gomnee. It's independent of Anthropic, the company that makes Claude.
