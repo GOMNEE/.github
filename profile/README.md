@@ -12,9 +12,29 @@ Your first post is free. After that, plans start at US$19 a month for each compa
 
 Today Gomnee publishes to WordPress, Framer, Ghost or your own CMS. More to come. For your own CMS, give your coding agent [this guide](https://gomnee.com/.well-known/agent-skills/make-site-gomnee-ready/SKILL.md).
 
-### Looking for the old Gomnee?
+### How to get Gomnee’s skills
 
-Until December 2026, Gomnee was a dashboard with nine skills for Claude and Codex. Today's version replaced it. If you installed the old plugin, [here's how to remove it](https://github.com/GOMNEE/gomnee-plugins#if-you-installed-the-old-plugin).
+[Connect Gomnee to Claude](https://claude.ai/directory/connectors/gomnee). Gomnee delivers its skills directly through its MCP server, so there’s no separate plugin to install.
+
+<details>
+<summary>Already installed the old plugin in Claude Code?</summary>
+
+The old plugin used tools that are no longer available. To remove it, run:
+
+```sh
+claude plugin uninstall gomnee@gomnee
+claude plugin marketplace remove gomnee
+```
+
+Then add the current server to Claude Code:
+
+```sh
+claude mcp add --scope user --transport http gomnee https://app.gomnee.com/mcp
+```
+
+Open `/mcp`, choose Gomnee and sign in.
+
+</details>
 
 ---
 
